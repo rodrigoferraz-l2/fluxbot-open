@@ -1,0 +1,19 @@
+# FluxBot monitoring — smoke health + Evolution watchdog (Task 11)
+#
+# Instalação no servidor (formato /etc/cron.d — o 6º campo é o USUÁRIO):
+#   scp scripts/cron/fluxbot-monitor.cron root@203.0.113.10:/etc/cron.d/fluxbot-monitor
+#   ssh root@... 'chmod 644 /etc/cron.d/fluxbot-monitor && systemctl restart cron'
+#
+# Alertas Telegram exigem TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID em /opt/fluxbot/.env
+# Política de dono: smoke = bot-down/db/anthropic (na hora);
+#                   monitor_evolution = evolution desconectada (threshold) + "Duplicated ignored"
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+# smoke health (db+anthropic+bot vivo) a cada 5 min
+*/5 * * * * root cd /opt/fluxbot && ./venv/bin/python scripts/smoke_health.py >> /var/log/fluxbot-smoke.log 2>&1
+# watchdog Evolution (desconexao persistente + Duplicated ignored) a cada 5 min
+*/5 * * * * root cd /opt/fluxbot && ./venv/bin/python scripts/monitor_evolution.py >> /var/log/fluxbot-monitor.log 2>&1
+# smoke FluxBoard (app Vercel + Supabase auth/health) — o ping no Supabase é o keep-alive do free tier
+*/10 * * * * root cd /opt/fluxbot && ./venv/bin/python scripts/smoke_fluxboard.py >> /var/log/fluxboard-smoke.log 2>&1
+# backup diário: SQLite do FluxBot + pg_dump do FluxBoard (exige FLUXBOARD_PG_URL em /opt/fluxbot/.env.backup, chmod 600)
+15 3 * * * root bash /opt/fluxbot/scripts/backup_diario.sh >> /var/log/backup-diario.log 2>&1
