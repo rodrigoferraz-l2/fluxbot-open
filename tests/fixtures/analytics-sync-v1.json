@@ -1,0 +1,497 @@
+[
+  {
+    "clinic_id": "11111111-1111-1111-1111-111111111111",
+    "doctor_crm": "11111",
+    "competencia": "2026-01-01",
+    "faturamento_total": 300,
+    "impostos": 60,
+    "rateio": 20,
+    "total_glosa": 10,
+    "total_liquido": 210,
+    "vlr_consulta": 100,
+    "vlr_cirurgia": 100,
+    "vlr_produtividade": 200,
+    "status": "final",
+    "analytics": {
+      "versao": 1,
+      "digest": "498225e371e1abf873496138f7c98383bf7c95f2e1b7e178b1a131c7e43b906c",
+      "base_digest": null,
+      "composicao": {
+        "versao_contrato": 1,
+        "metrica": "repasse_liquido",
+        "versao_metrica": "tope-legado-v1",
+        "moeda": "BRL",
+        "operacao": "composicao",
+        "disponibilidade": "disponivel",
+        "competencia": "2026-01",
+        "pagamento_referencia": "2026-04",
+        "reconciliacao": "conferida",
+        "atual": {
+          "competencia": "2026-01",
+          "pagamento_referencia": "2026-04",
+          "bruto": "300.00",
+          "liquido": "210.00",
+          "componentes": [
+            {
+              "id": "produtividade_medico",
+              "rotulo": "Produtividade (parcela do médico)",
+              "valor": "100.00"
+            },
+            {
+              "id": "cirurgias",
+              "rotulo": "Cirurgias",
+              "valor": "100.00"
+            },
+            {
+              "id": "consultas",
+              "rotulo": "Consultas",
+              "valor": "100.00"
+            },
+            {
+              "id": "impostos",
+              "rotulo": "Impostos",
+              "valor": "-60.00"
+            },
+            {
+              "id": "rateio",
+              "rotulo": "Rateio",
+              "valor": "-20.00"
+            },
+            {
+              "id": "glosas",
+              "rotulo": "Glosas",
+              "valor": "-10.00"
+            }
+          ]
+        },
+        "base": null,
+        "competencia_base": null,
+        "delta": null,
+        "quantidade_registros": 1,
+        "avisos": [
+          "pagamento_nao_confirma_credito",
+          "registros_nao_sao_atendimentos"
+        ]
+      },
+      "variacao": {
+        "versao_contrato": 1,
+        "metrica": "repasse_liquido",
+        "versao_metrica": "tope-legado-v1",
+        "moeda": "BRL",
+        "operacao": "variacao",
+        "disponibilidade": "base_ausente",
+        "competencia": "2026-01",
+        "pagamento_referencia": "2026-04",
+        "reconciliacao": "conferida",
+        "atual": {
+          "competencia": "2026-01",
+          "pagamento_referencia": "2026-04",
+          "bruto": "300.00",
+          "liquido": "210.00",
+          "componentes": [
+            {
+              "id": "produtividade_medico",
+              "rotulo": "Produtividade (parcela do médico)",
+              "valor": "100.00"
+            },
+            {
+              "id": "cirurgias",
+              "rotulo": "Cirurgias",
+              "valor": "100.00"
+            },
+            {
+              "id": "consultas",
+              "rotulo": "Consultas",
+              "valor": "100.00"
+            },
+            {
+              "id": "impostos",
+              "rotulo": "Impostos",
+              "valor": "-60.00"
+            },
+            {
+              "id": "rateio",
+              "rotulo": "Rateio",
+              "valor": "-20.00"
+            },
+            {
+              "id": "glosas",
+              "rotulo": "Glosas",
+              "valor": "-10.00"
+            }
+          ]
+        },
+        "base": null,
+        "competencia_base": "2025-12",
+        "delta": null,
+        "quantidade_registros": 1,
+        "avisos": [
+          "pagamento_nao_confirma_credito",
+          "registros_nao_sao_atendimentos",
+          "causas_operacionais_nao_comprovadas"
+        ]
+      }
+    },
+    "analytics_digest": "498225e371e1abf873496138f7c98383bf7c95f2e1b7e178b1a131c7e43b906c",
+    "mes_referencia": "2026-04-01",
+    "analytics_synced_at": "2026-10-19T17:00:00Z"
+  },
+  {
+    "clinic_id": "11111111-1111-1111-1111-111111111111",
+    "doctor_crm": "11111",
+    "competencia": "2026-02-01",
+    "faturamento_total": 250,
+    "impostos": 50,
+    "rateio": 30,
+    "total_glosa": 10,
+    "total_liquido": 160,
+    "vlr_consulta": 100,
+    "vlr_cirurgia": 50,
+    "vlr_produtividade": 200,
+    "status": "final",
+    "analytics": {
+      "versao": 1,
+      "digest": "8c8cbbbc22cbb35a63021a1133976c7342b8a71b53c6ac67c82bce878b216982",
+      "base_digest": "498225e371e1abf873496138f7c98383bf7c95f2e1b7e178b1a131c7e43b906c",
+      "composicao": {
+        "versao_contrato": 1,
+        "metrica": "repasse_liquido",
+        "versao_metrica": "tope-legado-v1",
+        "moeda": "BRL",
+        "operacao": "composicao",
+        "disponibilidade": "disponivel",
+        "competencia": "2026-02",
+        "pagamento_referencia": "2026-05",
+        "reconciliacao": "conferida",
+        "atual": {
+          "competencia": "2026-02",
+          "pagamento_referencia": "2026-05",
+          "bruto": "250.00",
+          "liquido": "160.00",
+          "componentes": [
+            {
+              "id": "produtividade_medico",
+              "rotulo": "Produtividade (parcela do médico)",
+              "valor": "100.00"
+            },
+            {
+              "id": "cirurgias",
+              "rotulo": "Cirurgias",
+              "valor": "50.00"
+            },
+            {
+              "id": "consultas",
+              "rotulo": "Consultas",
+              "valor": "100.00"
+            },
+            {
+              "id": "impostos",
+              "rotulo": "Impostos",
+              "valor": "-50.00"
+            },
+            {
+              "id": "rateio",
+              "rotulo": "Rateio",
+              "valor": "-30.00"
+            },
+            {
+              "id": "glosas",
+              "rotulo": "Glosas",
+              "valor": "-10.00"
+            }
+          ]
+        },
+        "base": null,
+        "competencia_base": null,
+        "delta": null,
+        "quantidade_registros": 1,
+        "avisos": [
+          "pagamento_nao_confirma_credito",
+          "registros_nao_sao_atendimentos"
+        ]
+      },
+      "variacao": {
+        "versao_contrato": 1,
+        "metrica": "repasse_liquido",
+        "versao_metrica": "tope-legado-v1",
+        "moeda": "BRL",
+        "operacao": "variacao",
+        "disponibilidade": "disponivel",
+        "competencia": "2026-02",
+        "pagamento_referencia": "2026-05",
+        "reconciliacao": "conferida",
+        "atual": {
+          "competencia": "2026-02",
+          "pagamento_referencia": "2026-05",
+          "bruto": "250.00",
+          "liquido": "160.00",
+          "componentes": [
+            {
+              "id": "produtividade_medico",
+              "rotulo": "Produtividade (parcela do médico)",
+              "valor": "100.00"
+            },
+            {
+              "id": "cirurgias",
+              "rotulo": "Cirurgias",
+              "valor": "50.00"
+            },
+            {
+              "id": "consultas",
+              "rotulo": "Consultas",
+              "valor": "100.00"
+            },
+            {
+              "id": "impostos",
+              "rotulo": "Impostos",
+              "valor": "-50.00"
+            },
+            {
+              "id": "rateio",
+              "rotulo": "Rateio",
+              "valor": "-30.00"
+            },
+            {
+              "id": "glosas",
+              "rotulo": "Glosas",
+              "valor": "-10.00"
+            }
+          ]
+        },
+        "base": {
+          "competencia": "2026-01",
+          "pagamento_referencia": "2026-04",
+          "bruto": "300.00",
+          "liquido": "210.00",
+          "componentes": [
+            {
+              "id": "produtividade_medico",
+              "rotulo": "Produtividade (parcela do médico)",
+              "valor": "100.00"
+            },
+            {
+              "id": "cirurgias",
+              "rotulo": "Cirurgias",
+              "valor": "100.00"
+            },
+            {
+              "id": "consultas",
+              "rotulo": "Consultas",
+              "valor": "100.00"
+            },
+            {
+              "id": "impostos",
+              "rotulo": "Impostos",
+              "valor": "-60.00"
+            },
+            {
+              "id": "rateio",
+              "rotulo": "Rateio",
+              "valor": "-20.00"
+            },
+            {
+              "id": "glosas",
+              "rotulo": "Glosas",
+              "valor": "-10.00"
+            }
+          ]
+        },
+        "competencia_base": "2026-01",
+        "delta": "-50.00",
+        "quantidade_registros": 1,
+        "avisos": [
+          "pagamento_nao_confirma_credito",
+          "registros_nao_sao_atendimentos",
+          "causas_operacionais_nao_comprovadas"
+        ]
+      }
+    },
+    "analytics_digest": "8c8cbbbc22cbb35a63021a1133976c7342b8a71b53c6ac67c82bce878b216982",
+    "mes_referencia": "2026-05-01",
+    "analytics_synced_at": "2026-10-19T17:00:00Z"
+  },
+  {
+    "clinic_id": "11111111-1111-1111-1111-111111111111",
+    "doctor_crm": "11111",
+    "competencia": "2026-03-01",
+    "faturamento_total": 0.01,
+    "impostos": 0,
+    "rateio": 0,
+    "total_glosa": 0,
+    "total_liquido": 0.01,
+    "vlr_consulta": 0,
+    "vlr_cirurgia": 0,
+    "vlr_produtividade": 0.03,
+    "status": "final",
+    "analytics": {
+      "versao": 1,
+      "digest": "65929c61123763ed82b317da9a182a59da23ec2340636db7e21498e0aa1a5e99",
+      "base_digest": "8c8cbbbc22cbb35a63021a1133976c7342b8a71b53c6ac67c82bce878b216982",
+      "composicao": {
+        "versao_contrato": 1,
+        "metrica": "repasse_liquido",
+        "versao_metrica": "tope-legado-v1",
+        "moeda": "BRL",
+        "operacao": "composicao",
+        "disponibilidade": "disponivel",
+        "competencia": "2026-03",
+        "pagamento_referencia": "2026-06",
+        "reconciliacao": "conferida",
+        "atual": {
+          "competencia": "2026-03",
+          "pagamento_referencia": "2026-06",
+          "bruto": "0.01",
+          "liquido": "0.01",
+          "componentes": [
+            {
+              "id": "produtividade_medico",
+              "rotulo": "Produtividade (parcela do médico)",
+              "valor": "0.02"
+            },
+            {
+              "id": "cirurgias",
+              "rotulo": "Cirurgias",
+              "valor": "0.00"
+            },
+            {
+              "id": "consultas",
+              "rotulo": "Consultas",
+              "valor": "0.00"
+            },
+            {
+              "id": "impostos",
+              "rotulo": "Impostos",
+              "valor": "0.00"
+            },
+            {
+              "id": "rateio",
+              "rotulo": "Rateio",
+              "valor": "0.00"
+            },
+            {
+              "id": "glosas",
+              "rotulo": "Glosas",
+              "valor": "0.00"
+            },
+            {
+              "id": "arredondamento_bruto",
+              "rotulo": "Arredondamento do bruto",
+              "valor": "-0.01"
+            }
+          ]
+        },
+        "base": null,
+        "competencia_base": null,
+        "delta": null,
+        "quantidade_registros": 1,
+        "avisos": [
+          "pagamento_nao_confirma_credito",
+          "registros_nao_sao_atendimentos"
+        ]
+      },
+      "variacao": {
+        "versao_contrato": 1,
+        "metrica": "repasse_liquido",
+        "versao_metrica": "tope-legado-v1",
+        "moeda": "BRL",
+        "operacao": "variacao",
+        "disponibilidade": "disponivel",
+        "competencia": "2026-03",
+        "pagamento_referencia": "2026-06",
+        "reconciliacao": "conferida",
+        "atual": {
+          "competencia": "2026-03",
+          "pagamento_referencia": "2026-06",
+          "bruto": "0.01",
+          "liquido": "0.01",
+          "componentes": [
+            {
+              "id": "produtividade_medico",
+              "rotulo": "Produtividade (parcela do médico)",
+              "valor": "0.02"
+            },
+            {
+              "id": "cirurgias",
+              "rotulo": "Cirurgias",
+              "valor": "0.00"
+            },
+            {
+              "id": "consultas",
+              "rotulo": "Consultas",
+              "valor": "0.00"
+            },
+            {
+              "id": "impostos",
+              "rotulo": "Impostos",
+              "valor": "0.00"
+            },
+            {
+              "id": "rateio",
+              "rotulo": "Rateio",
+              "valor": "0.00"
+            },
+            {
+              "id": "glosas",
+              "rotulo": "Glosas",
+              "valor": "0.00"
+            },
+            {
+              "id": "arredondamento_bruto",
+              "rotulo": "Arredondamento do bruto",
+              "valor": "-0.01"
+            }
+          ]
+        },
+        "base": {
+          "competencia": "2026-02",
+          "pagamento_referencia": "2026-05",
+          "bruto": "250.00",
+          "liquido": "160.00",
+          "componentes": [
+            {
+              "id": "produtividade_medico",
+              "rotulo": "Produtividade (parcela do médico)",
+              "valor": "100.00"
+            },
+            {
+              "id": "cirurgias",
+              "rotulo": "Cirurgias",
+              "valor": "50.00"
+            },
+            {
+              "id": "consultas",
+              "rotulo": "Consultas",
+              "valor": "100.00"
+            },
+            {
+              "id": "impostos",
+              "rotulo": "Impostos",
+              "valor": "-50.00"
+            },
+            {
+              "id": "rateio",
+              "rotulo": "Rateio",
+              "valor": "-30.00"
+            },
+            {
+              "id": "glosas",
+              "rotulo": "Glosas",
+              "valor": "-10.00"
+            }
+          ]
+        },
+        "competencia_base": "2026-02",
+        "delta": "-159.99",
+        "quantidade_registros": 1,
+        "avisos": [
+          "pagamento_nao_confirma_credito",
+          "registros_nao_sao_atendimentos",
+          "causas_operacionais_nao_comprovadas"
+        ]
+      }
+    },
+    "analytics_digest": "65929c61123763ed82b317da9a182a59da23ec2340636db7e21498e0aa1a5e99",
+    "mes_referencia": "2026-06-01",
+    "analytics_synced_at": "2026-10-19T17:00:00Z"
+  }
+]

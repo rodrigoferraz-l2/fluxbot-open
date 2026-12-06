@@ -1,0 +1,14 @@
+{
+  "versao": 1,
+  "registros": [
+    {"crm": "11111", "competencia": "2026-01", "mes_referencia": "2026-04", "vlr_produtividade": 200, "vlr_cirurgia": 100, "vlr_consulta": 100, "vlr_bruto": 300, "vlr_imposto": 60, "vlr_rateio": 20, "vlr_glosa": 10, "vlr_liquido": 210},
+    {"crm": "11111", "competencia": "2026-02", "mes_referencia": "2026-05", "vlr_produtividade": 200, "vlr_cirurgia": 50, "vlr_consulta": 100, "vlr_bruto": 250, "vlr_imposto": 50, "vlr_rateio": 30, "vlr_glosa": 10, "vlr_liquido": 160},
+    {"crm": "11111", "competencia": "2026-03", "mes_referencia": "2026-06", "vlr_produtividade": 0.03, "vlr_cirurgia": 0, "vlr_consulta": 0, "vlr_bruto": 0.01, "vlr_imposto": 0, "vlr_rateio": 0, "vlr_glosa": 0, "vlr_liquido": 0.01}
+  ],
+  "esperado": {
+    "liquidos": ["210.00", "160.00", "0.01"],
+    "delta_fevereiro": "-50.00",
+    "componentes_fevereiro": {"produtividade_medico": "100.00", "cirurgias": "50.00", "consultas": "100.00", "impostos": "-50.00", "rateio": "-30.00", "glosas": "-10.00"},
+    "arredondamento_marco": "-0.01"
+  }
+}

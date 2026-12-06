@@ -1,0 +1,759 @@
+[
+  {
+    "nome": "composicao-direto",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-04",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 260
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 2,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "composicao",
+      "dialogo_semantico": true,
+      "formato": "direto"
+    },
+    "resposta": "Seu líquido ficou em R$ 210,00: R$ 300,00 de bruto menos R$ 90,00 de descontos.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\n",
+    "contexto_final": {
+      "modo_analise": "composicao",
+      "dialogo_semantico": true,
+      "formato": "direto",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "composicao-explicacao",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-04",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 260
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 2,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "composicao",
+      "dialogo_semantico": true,
+      "formato": "explicacao"
+    },
+    "resposta": "Do seu bruto de R$ 300,00, foram descontados R$ 90,00. O líquido apurado ficou em R$ 210,00.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\nOs descontos são: impostos de R$ 60,00; rateio de R$ 20,00; glosas de R$ 10,00.",
+    "contexto_final": {
+      "modo_analise": "composicao",
+      "dialogo_semantico": true,
+      "formato": "explicacao",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "composicao-detalhado",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-04",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 260
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 2,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "composicao",
+      "dialogo_semantico": true,
+      "formato": "detalhado"
+    },
+    "resposta": "Do seu bruto de R$ 300,00, foram descontados R$ 90,00. O líquido apurado ficou em R$ 210,00.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\nComposição do bruto:\n• Produtividade (parcela do médico): R$ 100,00.\n• Cirurgias: R$ 100,00.\n• Consultas: R$ 100,00.\nDescontos registrados:\n• Impostos: R$ 60,00.\n• Rateio: R$ 20,00.\n• Glosas: R$ 10,00.",
+    "contexto_final": {
+      "modo_analise": "composicao",
+      "dialogo_semantico": true,
+      "formato": "detalhado",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "composicao-legado",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-04",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 260
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 2,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "composicao",
+      "dialogo_semantico": false,
+      "formato": "legado"
+    },
+    "resposta": "Seu líquido de R$ 210,00 resulta das receitas menos os descontos registrados.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\n• Produtividade (parcela do médico): R$ 100,00.\n• Cirurgias: R$ 100,00.\n• Consultas: R$ 100,00.\n• Impostos: −R$ 60,00.\n• Rateio: −R$ 20,00.\n• Glosas: −R$ 10,00.\nBruto registrado: R$ 300,00. Líquido: R$ 210,00.",
+    "contexto_final": {
+      "modo_analise": "composicao",
+      "dialogo_semantico": false,
+      "formato": "legado",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "variacao-direto",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-04",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 260
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 2,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "variacao",
+      "dialogo_semantico": true,
+      "formato": "direto"
+    },
+    "resposta": "O líquido diminuiu R$ 50,00 em relação à competência 2026-01.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\nAnterior: R$ 260,00. Atual: R$ 210,00.\nAs alterações dos componentes reduziram o líquido em R$ 50,00.",
+    "contexto_final": {
+      "modo_analise": "variacao",
+      "dialogo_semantico": true,
+      "formato": "direto",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "variacao-explicacao",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-04",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 260
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 2,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "variacao",
+      "dialogo_semantico": true,
+      "formato": "explicacao"
+    },
+    "resposta": "O líquido diminuiu R$ 50,00 em relação à competência 2026-01.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\nAnterior: R$ 260,00. Atual: R$ 210,00.\nAs alterações dos componentes reduziram o líquido em R$ 50,00.\nMaiores contribuições em cada direção:\n• Cirurgias: −R$ 50,00 no líquido (redução do valor registrado).\nOs registros não comprovam causas operacionais para essas mudanças.",
+    "contexto_final": {
+      "modo_analise": "variacao",
+      "dialogo_semantico": true,
+      "formato": "explicacao",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "variacao-detalhado",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-04",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 260
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 2,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "variacao",
+      "dialogo_semantico": true,
+      "formato": "detalhado"
+    },
+    "resposta": "O líquido diminuiu R$ 50,00 em relação à competência 2026-01.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\nAnterior: R$ 260,00. Atual: R$ 210,00.\nAs alterações dos componentes reduziram o líquido em R$ 50,00.\nContribuição de cada componente:\n• Cirurgias: −R$ 50,00 no líquido (redução do valor registrado).\nOs registros não comprovam causas operacionais para essas mudanças.",
+    "contexto_final": {
+      "modo_analise": "variacao",
+      "dialogo_semantico": true,
+      "formato": "detalhado",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "variacao-legado",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-04",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 260
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 2,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "variacao",
+      "dialogo_semantico": false,
+      "formato": "legado"
+    },
+    "resposta": "O líquido diminuiu R$ 50,00 em relação à competência 2026-01.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\nAnterior: R$ 260,00. Atual: R$ 210,00.\nContribuição de cada componente para a diferença:\n• Cirurgias: −R$ 50,00 no líquido.\nEssas são contribuições numéricas. Os registros não comprovam causas como mudança de agenda ou atraso de convênio.",
+    "contexto_final": {
+      "modo_analise": "variacao",
+      "dialogo_semantico": false,
+      "formato": "legado",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "cobertura",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "cobertura"
+    },
+    "resposta": "Existe repasse consolidado, mas não há procedimentos detalhados vinculados a essa competência no seu cadastro. Isso não significa que você não realizou atendimentos. A gestão precisa conferir o detalhamento.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.",
+    "contexto_final": {
+      "modo_analise": "cobertura",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "periodo",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "periodo"
+    },
+    "resposta": "Competência: 2026-02. Mês de pagamento de referência: 2026-05.\n\nCompetência é o período do relatório analisado. O mês de pagamento de referência não confirma um crédito bancário efetivo.",
+    "contexto_final": {
+      "modo_analise": "periodo",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "pagamento",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "composicao",
+      "mes": "2026-05",
+      "base_periodo": "pagamento"
+    },
+    "resposta": "Seu líquido de R$ 210,00 resulta das receitas menos os descontos registrados.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\n• Produtividade (parcela do médico): R$ 100,00.\n• Cirurgias: R$ 100,00.\n• Consultas: R$ 100,00.\n• Impostos: −R$ 60,00.\n• Rateio: −R$ 20,00.\n• Glosas: −R$ 10,00.\nBruto registrado: R$ 300,00. Líquido: R$ 210,00.\nExiste repasse consolidado, mas não há procedimentos detalhados vinculados a essa competência no seu cadastro. Isso não significa que você não realizou atendimentos. A gestão precisa conferir o detalhamento.",
+    "contexto_final": {
+      "modo_analise": "composicao",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "ambiguo",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 260
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {
+      "mes": "2026-05",
+      "base_periodo": "pagamento"
+    },
+    "resposta": "Há mais de uma competência nesse mês de pagamento. Informe a competência para analisar um repasse por vez.",
+    "contexto_final": {
+      "mes": "2026-05",
+      "base_periodo": "pagamento"
+    }
+  },
+  {
+    "nome": "sem-base",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "variacao"
+    },
+    "resposta": "Encontrei o repasse de 2026-02, mas não o de 2026-01. Não consigo explicar uma variação entre esses meses.\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.",
+    "contexto_final": {
+      "modo_analise": "variacao",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "divergente",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 999
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {},
+    "resposta": "Os componentes registrados não reconciliam com o total do repasse. Solicite conferência à gestão antes de atribuir uma causa.\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.",
+    "contexto_final": {
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "base-divergente",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      },
+      {
+        "crm": "11111",
+        "competencia": "2026-01",
+        "mes_referencia": "2026-04",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 150,
+        "vlr_consulta": 100,
+        "vlr_bruto": 350,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 999
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {
+      "modo_analise": "variacao"
+    },
+    "resposta": "O repasse do mês anterior não reconcilia com seus componentes. Solicite conferência à gestão.\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.",
+    "contexto_final": {
+      "modo_analise": "variacao",
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "invalido",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": null,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {},
+    "resposta": "Há valores inválidos ou ausentes no repasse. Solicite conferência à gestão.\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.",
+    "contexto_final": {
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  },
+  {
+    "nome": "ausente",
+    "registros": [],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {},
+    "resposta": "Não encontrei repasse consolidado para esse período no seu cadastro. Não é possível explicar valores sem o registro.",
+    "contexto_final": {}
+  },
+  {
+    "nome": "outro-medico",
+    "registros": [
+      {
+        "crm": "22222",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {},
+    "resposta": "Não encontrei repasse consolidado para esse período no seu cadastro. Não é possível explicar valores sem o registro.",
+    "contexto_final": {}
+  },
+  {
+    "nome": "sem-crm",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 0,
+    "crm": null,
+    "intent": {},
+    "resposta": "Não consegui identificar seu cadastro.",
+    "contexto_final": {}
+  },
+  {
+    "nome": "periodo-invalido",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {
+      "mes": "2026-99"
+    },
+    "resposta": "Informe um mês válido no formato AAAA-MM.",
+    "contexto_final": {
+      "mes": "2026-99"
+    }
+  },
+  {
+    "nome": "restrito",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 20,
+        "vlr_glosa": 10,
+        "vlr_liquido": 210
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {
+      "erro_analise": "Somente seus dados."
+    },
+    "resposta": "Somente seus dados.",
+    "contexto_final": {
+      "erro_analise": "Somente seus dados."
+    }
+  },
+  {
+    "nome": "negativo",
+    "registros": [
+      {
+        "crm": "11111",
+        "competencia": "2026-02",
+        "mes_referencia": "2026-05",
+        "vlr_produtividade": 200,
+        "vlr_cirurgia": 100,
+        "vlr_consulta": 100,
+        "vlr_bruto": 300,
+        "vlr_imposto": 60,
+        "vlr_rateio": 300,
+        "vlr_glosa": 10,
+        "vlr_liquido": -70
+      }
+    ],
+    "quantidade": 0,
+    "crm": "11111",
+    "intent": {},
+    "resposta": "Seu líquido de R$ -70,00 resulta das receitas menos os descontos registrados.\n\nCompetência: 2026-02. Mês de pagamento de referência: 2026-05.\n• Produtividade (parcela do médico): R$ 100,00.\n• Cirurgias: R$ 100,00.\n• Consultas: R$ 100,00.\n• Impostos: −R$ 60,00.\n• Rateio: −R$ 300,00.\n• Glosas: −R$ 10,00.\nBruto registrado: R$ 300,00. Líquido: R$ -70,00.\nExiste repasse consolidado, mas não há procedimentos detalhados vinculados a essa competência no seu cadastro. Isso não significa que você não realizou atendimentos. A gestão precisa conferir o detalhamento.",
+    "contexto_final": {
+      "mes": "2026-02",
+      "base_periodo": "competencia"
+    }
+  }
+]
