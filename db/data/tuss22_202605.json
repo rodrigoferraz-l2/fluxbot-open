@@ -1,0 +1,1127 @@
+{
+  "source": "https://www.ans.gov.br/arquivos/extras/tiss/Padrao_TISS_Representacao_de_Conceitos_em_Saude_202605.zip",
+  "xlsx_sha256": "bc8c9ebc3afdc540fe1abbcfaeba15bc295e7cd6b94c9c08d7af51b1dcf12758",
+  "scope": "224 codes audited in Clínica Exemplo history through June 2026; not the full TUSS catalog",
+  "codes": {
+    "10101012": {
+      "nome": "Consulta em consultório (no horário normal ou preestabelecido)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "10101039": {
+      "nome": "Consulta em pronto socorro",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "10102019": {
+      "nome": "Visita hospitalar (paciente internado)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "20103301": {
+      "nome": "Infiltração de ponto gatilho (por músculo) ou agulhamento seco (por músculo)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "20104090": {
+      "nome": "Curativo de extremidades de origem vascular",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "20104103": {
+      "nome": "Curativos em geral sem anestesia, exceto queimados",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "20202040": {
+      "nome": "Monitorização neurofisiológica intra-operatória",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101182": {
+      "nome": "Correção de deformidades por exérese de tumores, cicatrizes ou ferimentos, com o emprego de expansores de tecido, em retalhos cutâneos (por estágio)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101280": {
+      "nome": "Desbridamento cirúrgico - por unidade topográfica (UT)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101310": {
+      "nome": "Enxerto composto",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101484": {
+      "nome": "Exérese de unha",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101522": {
+      "nome": "Extensos ferimentos, cicatrizes ou tumores - excisão e retalhos cutâneos da região",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101530": {
+      "nome": "Extensos ferimentos, cicatrizes ou tumores - exérese e emprego de retalhos cutâneos ou musculares  cruzados (por estágio)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101549": {
+      "nome": "Extensos ferimentos, cicatrizes ou tumores - exérese e retalhos cutâneos à distância",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101557": {
+      "nome": "Extensos ferimentos, cicatrizes ou tumores - exérese e rotação de retalho fasciocutâneo ou axial",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101620": {
+      "nome": "Incisão e drenagem de abscesso, hematoma ou panarício",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101719": {
+      "nome": "Retalho muscular ou miocutâneo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101735": {
+      "nome": "Retirada de corpo estranho subcutâneo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101786": {
+      "nome": "Sutura de extensos ferimentos com ou sem desbridamento",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101794": {
+      "nome": "Sutura de pequenos ferimentos com ou sem desbridamento",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101891": {
+      "nome": "Tratamento de fístula cutânea",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101913": {
+      "nome": "TU partes moles - exérese",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101930": {
+      "nome": "Abscesso de unha (drenagem) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101948": {
+      "nome": "Cantoplastia ungueal",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30101956": {
+      "nome": "Unha (enxerto) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30502187": {
+      "nome": "Ressecção de tumor benigno",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30701066": {
+      "nome": "Digitais (da face volar e látero-cubital dos dedos médio e anular da mão) - transplantes cutâneos",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30710022": {
+      "nome": "Retirada de fios, pinos, parafusos ou hastes metálicas intra-ósseas",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30710030": {
+      "nome": "Retirada de placas",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30710057": {
+      "nome": "Retirada de fixadores externos",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30711010": {
+      "nome": "Imobilizações não-gessadas (qualquer segmento)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30711029": {
+      "nome": "Imobilização de membro inferior",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30711037": {
+      "nome": "Imobilização de membro superior",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30712033": {
+      "nome": "Colar",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30712092": {
+      "nome": "Luva",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30713064": {
+      "nome": "Manipulação articular sob anestesia geral",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30713137": {
+      "nome": "Punção articular diagnóstica ou terapêutica (infiltração) - orientada ou não por método de imagem",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30713145": {
+      "nome": "Punção extra-articular diagnóstica ou terapêutica (infiltração/agulhamento seco) - orientada ou não por método de imagem",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715016": {
+      "nome": "Artrodese da coluna com instrumentação por segmento",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715024": {
+      "nome": "Artrodese de coluna via anterior ou póstero lateral - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715059": {
+      "nome": "Cirurgia de coluna por via endoscópica",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715091": {
+      "nome": "Descompressão medular e/ou cauda equina",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715180": {
+      "nome": "Hérnia de disco tóraco-lombar - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715199": {
+      "nome": "Laminectomia ou laminotomia",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715210": {
+      "nome": "Osteomielite de coluna - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715270": {
+      "nome": "Retirada de material de síntese - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715369": {
+      "nome": "Tratamento microcirúrgico do canal vertebral estreito por segmento",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715393": {
+      "nome": "Hérnia de disco cervical - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30717043": {
+      "nome": "Biópsia cirúrgica da cintura escapular",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30717086": {
+      "nome": "Fratura de cintura escapular - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30717094": {
+      "nome": "Fraturas e/ou luxações e/ou avulsões - redução incruenta - em articulação escápulo-umeral e cintura escapular",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30717108": {
+      "nome": "Fraturas e/ou luxações e/ou avulsões - tratamento cirúrgico - em articulação escápulo-umeral e cintura escapular",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30717140": {
+      "nome": "Ressecção parcial ou total de clavícula - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30717167": {
+      "nome": "Transferências musculares ao nível do ombro - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30718040": {
+      "nome": "Fratura (incluindo descolamento epifisário) - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30718058": {
+      "nome": "Fratura (incluindo descolamento epifisário) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30718066": {
+      "nome": "Fratura de úmero - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30719046": {
+      "nome": "Artrotomia de cotovelo - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30719070": {
+      "nome": "Fratura de cotovelo - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30719100": {
+      "nome": "Fraturas e ou luxações - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30720010": {
+      "nome": "Abaixamento miotendinoso no antebraço",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30720028": {
+      "nome": "Alongamento dos ossos do antebraço com fixador externo dinâmico - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30720087": {
+      "nome": "Fratura do antebraço - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30720095": {
+      "nome": "Fratura e/ou luxações (incluindo descolamento epifisário cotovelo-punho) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30720117": {
+      "nome": "Fratura viciosamente consolidada de antebraço - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30720125": {
+      "nome": "Osteomielite dos ossos do antebraço - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30720133": {
+      "nome": "Pseudartroses e ou osteotomias - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30721083": {
+      "nome": "Artrotomia - tratamento cirúrgico - punho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30721130": {
+      "nome": "Fratura de punho - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30721172": {
+      "nome": "Fraturas do carpo - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30721180": {
+      "nome": "Fraturas e/ou luxações do punho - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30721202": {
+      "nome": "Luxação do carpo - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30721245": {
+      "nome": "Sinovectomia de punho - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722039": {
+      "nome": "Abscessos de dedo (drenagem) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722128": {
+      "nome": "Artroplastia com implante na mão (MF e IF) múltipla",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722306": {
+      "nome": "Enxerto ósseo (perda de substância) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722349": {
+      "nome": "Fratura de falanges - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722381": {
+      "nome": "Fratura de metacarpiano - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722403": {
+      "nome": "Fraturas de falanges ou metacarpianos - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722411": {
+      "nome": "Fraturas de falanges ou metacarpianos - tratamento cirúrgico com fixação",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722420": {
+      "nome": "Fraturas e/ou luxações de falanges (interfalangeanas) - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722438": {
+      "nome": "Fraturas e/ou luxações de falanges (interfalangeanas) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722497": {
+      "nome": "Luxação metacarpofalangeana - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722535": {
+      "nome": "Osteossíntese de fratura de falange e metacarpeana com uso de miniparafuso",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722632": {
+      "nome": "Reconstrução da falange com retalho homodigital",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722810": {
+      "nome": "Sinovectomia da mão (1 articulação)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722829": {
+      "nome": "Sinovectomia da mão (múltiplas)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30722888": {
+      "nome": "Tratamento da pseudoartrose do escafóide com transplante ósseo vascularizado e fixação com micro parafuso",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30723035": {
+      "nome": "Fratura da cintura pélvica - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30723043": {
+      "nome": "Fratura/luxação com fixador externo - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30723078": {
+      "nome": "Osteomielite  ao nível da pelve - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30723086": {
+      "nome": "Osteotomias / artrodeses - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30724058": {
+      "nome": "Artroplastia (qualquer técnica ou versão de quadril) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30724090": {
+      "nome": "Artrotomia de quadril infectada (incisão e drenagem de artrite séptica) sem retirada de componente - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30724228": {
+      "nome": "Osteotomia - fixador externo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30724236": {
+      "nome": "Osteotomias  ao  nível  do  colo ou  região trocanteriana (Sugioka, Martin, Bombelli etc) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30724244": {
+      "nome": "Osteotomias supra-acetabulares (Chiari, Pemberton, \"dial\", etc) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30724252": {
+      "nome": "Punção-biópsia coxo-femoral-artrocentese",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30725011": {
+      "nome": "Alongamento / transporte ósseo / pseudoartrose com fixador externo - coxa/fêmur",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30725097": {
+      "nome": "Epifisiodese (por segmento) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30725127": {
+      "nome": "Fraturas de fêmur - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30725143": {
+      "nome": "Osteomielite de fêmur - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30725151": {
+      "nome": "Pseudartroses e/ou osteotomias - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726034": {
+      "nome": "Artroplastia total de joelho com implantes - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726042": {
+      "nome": "Artrotomia - tratamento cirúrgico - joelho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726085": {
+      "nome": "Fratura de joelho - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726093": {
+      "nome": "Fratura e/ou luxação de patela (inclusive osteocondral) - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726107": {
+      "nome": "Fratura e/ou luxação de patela - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726115": {
+      "nome": "Fraturas e/ou luxações ao nível do joelho - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726158": {
+      "nome": "Lesões complexas de joelho (fratura com lesão ligamentar e meniscal) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726166": {
+      "nome": "Lesões intrínsecas  de  joelho  (lesões  condrais,  osteocondrite dissecante, plica patológica, corpos livres, artrofitose) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726174": {
+      "nome": "Lesões ligamentares agudas - tratamento incruento",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726182": {
+      "nome": "Lesões ligamentares agudas - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726190": {
+      "nome": "Lesões ligamentares periféricas crônicas - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726220": {
+      "nome": "Osteotomias ao nível do joelho - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726239": {
+      "nome": "Realinhamentos do aparelho extensor - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726280": {
+      "nome": "Toalete cirúrgica - correção de joelho flexo - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30726298": {
+      "nome": "Transplantes homólogos ao nível do joelho - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30727103": {
+      "nome": "Fratura de osso da perna - tratamento conservador",
+      "inicio": "2010-09-09",
+      "fim": null
+    },
+    "30727138": {
+      "nome": "Fraturas de tíbia associada ou não a fíbula (inclui descolamento epifisário) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30727154": {
+      "nome": "Osteomielite dos ossos da perna - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30727162": {
+      "nome": "Osteotomias e/ou pseudartroses - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30728029": {
+      "nome": "Artrite ou osteoartrite - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30728061": {
+      "nome": "Artrorrise do tornozelo - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30728070": {
+      "nome": "Artrotomia de tornozelo - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30728096": {
+      "nome": "Fratura de tornozelo - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30728118": {
+      "nome": "Fraturas e/ou luxações ao nível do tornozelo - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30728126": {
+      "nome": "Fraturas e/ou luxações ao nível do tornozelo - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30728134": {
+      "nome": "Lesões ligamentares agudas ao nível do tornozelo - tratamento incruento",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30728142": {
+      "nome": "Lesões ligamentares agudas ao nível do tornozelo - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30728150": {
+      "nome": "Lesões ligamentares crônicas ao nível do tornozelo - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729041": {
+      "nome": "Artrodese de tarso e/ou médio pé - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729050": {
+      "nome": "Artrodese metatarso - falângica ou interfalângica - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729068": {
+      "nome": "Biópsia cirúrgica dos ossos do pé",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729084": {
+      "nome": "Correção de deformidades do pé com fixador externo dinâmico - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729092": {
+      "nome": "Correção de pé torto congênito com fixador externo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729106": {
+      "nome": "Deformidade dos dedos - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729130": {
+      "nome": "Fratura de osso do pé - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729149": {
+      "nome": "Fratura e/ou luxações do pé (exceto antepé) - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729157": {
+      "nome": "Fratura e/ou luxações do pé (exceto antepé) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729165": {
+      "nome": "Fraturas e/ou luxações do antepé - redução incruenta",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729181": {
+      "nome": "Hallux valgus (um pé) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729190": {
+      "nome": "Osteotomia ou pseudartrose do tarso e médio pé - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729203": {
+      "nome": "Osteotomia ou pseudartrose dos metatarsos/falanges - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729220": {
+      "nome": "Pé plano/pé cavo/coalisão tarsal - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729238": {
+      "nome": "Pé torto congênito (um pé) - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729246": {
+      "nome": "Ressecção de osso do pé - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729270": {
+      "nome": "Rotura do tendão de Aquiles - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30729343": {
+      "nome": "Tratamento cirúrgico do mal perfurante plantar",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30730031": {
+      "nome": "Desbridamento cirúrgico de feridas ou extremidades",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30730074": {
+      "nome": "Fasciotomia",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30730090": {
+      "nome": "Fasciotomias (descompressivas)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30730104": {
+      "nome": "Fasciotomias acima do punho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30730155": {
+      "nome": "Transposição muscular",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30730163": {
+      "nome": "Lesão ligamentar aguda - tratamento conservador",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731011": {
+      "nome": "Abertura de bainha tendinosa - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731038": {
+      "nome": "Bursectomia - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731062": {
+      "nome": "Sinovectomia - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731089": {
+      "nome": "Tenodese",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731097": {
+      "nome": "Tenólise no túnel osteofibroso",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731100": {
+      "nome": "Tenólise/tendonese - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731119": {
+      "nome": "Tenoplastia / enxerto de tendão - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731127": {
+      "nome": "Tenoplastia de tendão em outras regiões",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731151": {
+      "nome": "Tenorrafia no túnel osteofibroso até 2 dígitos",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731160": {
+      "nome": "Tenorrafia única em outras regiões",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731208": {
+      "nome": "Tenotomia",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731216": {
+      "nome": "Transposição de mais de 1 tendão - tratamento cirúrgico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731224": {
+      "nome": "Transposição única de tendão",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30731240": {
+      "nome": "Alongamento de tendões - tratamento cruento",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30732026": {
+      "nome": "Enxerto ósseo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30732085": {
+      "nome": "Tumor ósseo (ressecção com substituição)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30733014": {
+      "nome": "Sinovectomia total  - procedimento videoartroscópico de joelho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30733030": {
+      "nome": "Condroplastia (com remoção de corpos livres) - procedimento videoartroscópico de joelho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30733049": {
+      "nome": "Osteocondroplastia - estabilização, ressecção e/ou plastia #  - procedimento videoartroscópico de joelho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30733057": {
+      "nome": "Meniscectomia - um menisco - procedimento videoartroscópico de joelho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30733065": {
+      "nome": "Reparo ou sutura de um menisco - procedimento videoartroscópico de joelho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30733073": {
+      "nome": "Reconstrução, retencionamento ou reforço do ligamento cruzado anterior ou posterior #  - procedimento videoartroscópico de joelho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30733103": {
+      "nome": "Instabilidade femoro-patelar, release lateral da patela, retencionamento, reforço ou reconstrução do ligamento patelo-femoral medial #  - procedimento videoartroscópico de joelho",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30734045": {
+      "nome": "Osteocondroplastia - estabilização, ressecção e ou plastia (enxertia) # - procedimento videoartroscópico de tornozelo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30735017": {
+      "nome": "Sinovectomia total - procedimento videoartroscópico de ombro",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30735033": {
+      "nome": "Acromioplastia - procedimento videoartroscópico de ombro",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30735041": {
+      "nome": "Lesão labral - procedimento videoartroscópico de ombro",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30735050": {
+      "nome": "Luxação gleno-umeral - procedimento videoartroscópico de ombro",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30735068": {
+      "nome": "Ruptura do manguito rotador - procedimento videoartroscópico de ombro",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30735084": {
+      "nome": "Ressecção lateral da clavícula - procedimento videoartroscópico de ombro",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30735092": {
+      "nome": "Tenotomia da porção longa do bíceps - procedimento videoartroscópico de ombro",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30736021": {
+      "nome": "Sinovectomia parcial ou subtotal - procedimento videoartroscópico de cotovelo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30736030": {
+      "nome": "Condroplastia (com remoção de corpos livres) - procedimento videoartroscópico de cotovelo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30736048": {
+      "nome": "Osteocondroplastia - estabilização, ressecção e/ou plastia (enxertia) # - procedimento videoartroscópico de cotovelo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30737010": {
+      "nome": "Sinovectomia total - procedimento videoartroscópico de punho e túnel do carpo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30737044": {
+      "nome": "Osteocondroplastia - estabilização, ressecção e/ou plastia (enxertia) - procedimento videoartroscópico de punho e túnel do carpo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30737052": {
+      "nome": "Reconstrução, retencionamento ou reforço de ligamento ou reparo de cartilagem triangular # - procedimento videoartroscópico de punho e túnel do carpo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30737060": {
+      "nome": "Fraturas - redução e estabilização de cada superfície - procedimento videoartroscópico de punho e túnel do carpo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30737079": {
+      "nome": "Túnel do carpo - descompressão - procedimento videoartroscópico de punho e túnel do carpo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30738024": {
+      "nome": "Sinovectomia parcial e/ou remoção de corpos livres - procedimento videoartroscópico de coxofemoral",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30910099": {
+      "nome": "Exploração vascular em traumas de outros segmentos",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31401082": {
+      "nome": "Implante de cateter intracraniano",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31401309": {
+      "nome": "Tratamento cirúrgico do hematoma intracraniano",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403026": {
+      "nome": "Bloqueio de nervo periférico - nervos periféricos",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403034": {
+      "nome": "Denervação percutânea de faceta articular - por segmento",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403050": {
+      "nome": "Enxerto de nervo interfascicular, pediculado (1º estágio)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403115": {
+      "nome": "Excisão de tumores dos nervos periféricos",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403123": {
+      "nome": "Exploração cirúrgica de nervo (neurólise externa)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403174": {
+      "nome": "Microcirurgia do plexo braquial com a exploração, neurólise e enxertos interfasciculares para reparo das lesões",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403212": {
+      "nome": "Microneurólise intraneural ou intrafascicular de dois ou mais nervos",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403220": {
+      "nome": "Microneurólise múltiplas",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403239": {
+      "nome": "Microneurólise única",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403255": {
+      "nome": "Microneurorrafia de dedos da mão",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403280": {
+      "nome": "Neurólise das síndromes compressivas",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403352": {
+      "nome": "Transposição de nervo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31403360": {
+      "nome": "Tratamento microcirúrgico das neuropatias compressivas (tumoral, inflamatório, etc)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31405010": {
+      "nome": "Bloqueio do sistema nervoso autônomo",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31602118": {
+      "nome": "Bloqueio de nervo periférico - bloqueios anestésicos de nervos e estímulos neurovasculares",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31602126": {
+      "nome": "Bloqueio facetário para-espinhoso",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31602142": {
+      "nome": "Bloqueio neurolítico do plexo celíaco, simpático lombar ou torácico",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31602169": {
+      "nome": "Bloqueio peridural ou subaracnóideo com corticóide",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31602185": {
+      "nome": "Estimulação elétrica transcutânea",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "31602339": {
+      "nome": "Bloqueio anestésico de plexos nervosos (lombossacro, braquial, cervical) para tratamento de dor",
+      "inicio": "2012-10-10",
+      "fim": null
+    },
+    "40811026": {
+      "nome": "Radioscopia para acompanhamento de procedimento cirúrgico (por hora ou fração)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "40813363": {
+      "nome": "Coluna vertebral: infiltração foraminal ou facetária ou articular",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "40813533": {
+      "nome": "Drenagem percutânea não especificada",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "40814092": {
+      "nome": "Osteoplastia ou discectomia percutânea (vertebroplastia e outras)",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "40902056": {
+      "nome": "US - Intra-operatório",
+      "inicio": "2009-02-13",
+      "fim": null
+    },
+    "30715598": {
+      "nome": "Artroplastia discal de coluna vertebral",
+      "inicio": "2021-04-01",
+      "fim": null
+    }
+  }
+}

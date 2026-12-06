@@ -1,0 +1,34 @@
+# Dados sensíveis — nunca subir ao repositório
+data/
+!db/data/
+!db/data/tuss22_202605.json
+.env
+config/clinic.yaml
+db/medicos.db
+db/*.db
+*.db
+
+# Arquivos Excel locais
+*.xlsx
+*.xls
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Node (gauntlet promptfoo)
+node_modules/
+
+# macOS
+.DS_Store
+
+# Banco principal (root) - dados sensiveis
+medicos.db
+
+# Saidas de eval do gauntlet
+gauntlet/resultado_*.json

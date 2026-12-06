@@ -1,0 +1,12 @@
+# Example clinic configuration for FluxBot.
+# Copy to clinic.yaml and edit with your clinic's real values.
+# clinic.yaml is git-ignored — never commit real clinic data.
+clinic_name: "Clínica Exemplo"
+# Productivity split: 2.0 means 50% clinic / 50% doctor.
+split_factor: 2.0
+# Tax rate on the gross amount.
+tax_rate: 0.20
+# Months between the competence month and the payment month.
+payment_offset_months: 3
+# UUID of this clinic in the dashboard database.
+clinic_id: "00000000-0000-0000-0000-000000000000"
